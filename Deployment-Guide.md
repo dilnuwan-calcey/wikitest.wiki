@@ -130,3 +130,4 @@ Run the `deploy.sh` file multiple times to deploy multiple versions by using dif
 
 **NOTE &#x1F4D8; &#x1F4D8;** With the current architecture you don't have to up multiple worker and server versions to run multiple webclient versions. Just start a single worker and server with a suitable tag which can work with new webclient versions.
 
+&#x1F53C;&#x1F53C; End of the process, run a `docker ps` command and check whether all containers are running smoothly or use logs to check any failures. &#x1F53C;&#x1F53C;
