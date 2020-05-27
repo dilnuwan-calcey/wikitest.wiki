@@ -1,4 +1,3 @@
-# Deployment Guide
 ## Webclient Architechture
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3dbn4iSW7OlxS-amPZoi5eZQWOeEFVpJ396Ccu9ChamQRBs13scljGm7POGL6NMZF4zoefsk3DnES2uiTiH8CPXWsf2fNxnPlDNvYE3yomq0YqJ2bgxxsyu9B-inybX54aNn-z6Z-DIUEkkJHSKL5o=w797-h368-no)
