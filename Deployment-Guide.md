@@ -100,11 +100,33 @@ server {
 5. Once everything is set, run the <b>deploy.sh</b> file inside the repository using `bash deploy.sh`.
 6. You will get prompt to select an option.
 
-There will be 3 options.
+```sh
+************ImSMART Webclient Version Deploy************
+Select the option.
+1. Update NGINX reverse proxy configuration
+2. Deploy server and worker
+3. Deploy Webclient Ionic App
+Please enter your option :
+```
+Based on the selected option it will be prompted to enter further details.
 
 **OPTION 1** - Update NGINX reverse proxy configuration
 
+It will be prompted to enter 'Environment Name' here.(ex : development)
+This option is used to reload and apply new proxy configuration which has been added into `web.conf` file into to the already running nginx container instance.
+If the NGINX proxy is not running, this will create a new instance and apply the configuration.
+
 **OPTION 2** - Deploy server and worker
 
+It will be prompted to enter 'Environment Name'and 'Tag' here.(ex : development)
+If your option is 2, This will be used to start html5server and worker instances.
+
 **OPTION 3** - Deploy Webclient Ionic App
+
+It will be prompted to enter 'Environment Name'and 'Tag' here.(ex : development)
+With this option you can start multiple Webclient container instances which runs different versions.
+Run the `deploy.sh` file multiple times to deploy multiple versions by using different inputs.
+
+
+**NOTE &#x1F4D8; &#x1F4D8;** With the current architecture you don't have to up multiple worker and server versions to run multiple webclient versions. Just start a single worker and server with a suitable tag which can work with new webclient versions.
 
